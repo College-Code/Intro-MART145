@@ -1,0 +1,21 @@
+body{background-color: black;}
+
+/* Hi Melissa!, idk why but I decided to use padding for positioning, idk why not. */
+
+#good{color: white; font-size: 5vh; padding-left: 3vh;}
+
+#intro{color: white; font-size: 2.5vh; padding-left: 5vh; padding-bottom: 4vh;}
+
+#cream{height: 40vh; width: auto;}
+
+#zebra{height: 40vh; width: auto;}
+
+#for{color: white; font-size: 2.5vh; padding-top: 2vh; padding-left: 5vh; padding-bottom: 3vh;}
+
+#yep{color: white; font-size: 3vh; padding-left: 3vh; padding-bottom: 2vh;}
+
+#if{color: white; font-size: 2.5vh; padding-left: 5vh;}
+
+#fish{color: blue; font-size: 4vh; padding-left: 5vh; transition: color 0.3s;}
+
+#fish:hover{color: aqua;}
